@@ -1,7 +1,5 @@
 # 3. Software (protótipo)
 
-Repositório: **https://github.com/A_DEFINIR/eswt-pmr3540** (trocar pelo link definitivo)
-
 | Pasta | O que é | Linguagem |
 |---|---|---|
 | `firmware_prototipo/eswt_proto` | Firmware do protótipo de bancada | Arduino (C++) |
