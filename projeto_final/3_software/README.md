@@ -1,7 +1,5 @@
 # 3. Software (projeto final)
 
-Repositório: **https://github.com/A_DEFINIR/eswt-pmr3540** (trocar pelo link definitivo)
-
 | Pasta / arquivo | O que é | Linguagem |
 |---|---|---|
 | [`firmware_pico/`](firmware_pico/README.md) | Firmware do console para o Raspberry Pi Pico e a simulação que roda esse firmware sem hardware | MicroPython + Python |
